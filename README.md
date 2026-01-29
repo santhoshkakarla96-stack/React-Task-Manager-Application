@@ -37,20 +37,17 @@ Open [http://localhost:3000](http://localhost:3000) to view the app.
 
 ```
 src/
-├── App.js                  # Main component with state management
-├── App.css                 # Application styles
+├── App.js                  
+├── App.css                
 ├── components/
-│   ├── TaskInput.js        # Form to add new tasks
-│   ├── TaskItem.js         # Individual task with edit/delete
-│   └── TaskList.js         # Container for all tasks
-├── index.js                # Entry point
-└── index.css               # Base styles
-
+│   ├── TaskInput.js        
+│   ├── TaskItem.js         
+│   └── TaskList.js       
 public/
-└── index.html              # HTML template
+└── index.html          
 
-package.json                # Dependencies and scripts
-README.md                   # Documentation
+package.json              
+README.md                  
 ```
 
 ---
