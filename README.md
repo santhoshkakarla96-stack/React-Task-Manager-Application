@@ -16,23 +16,6 @@ This task manager app demonstrates core React concepts including hooks (useState
 
 ---
 
-##  Quick Start
-
-```bash
-# Install dependencies
-npm install
-
-# Start development server
-npm start
-
-# Build for production
-npm run build
-```
-
-Open [http://localhost:3000](http://localhost:3000) to view the app.
-
----
-
 ##  Project Structure
 
 ```
